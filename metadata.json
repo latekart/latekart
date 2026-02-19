@@ -1,0 +1,7 @@
+{
+  "name": "LateKart 🌙",
+  "description": "Late-night hostel shopping platform for KIIT KP7AB students with a dark carving theme and real-time order tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
